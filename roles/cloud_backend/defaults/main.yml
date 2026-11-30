@@ -27,6 +27,8 @@ cloud_apple_key_filename: AuthKey.p8
 # Signalements Bug/Incident (support-reports-2026-10-004)
 cloud_github_app_secrets_dir: /opt/essensys/secrets/github
 cloud_github_app_key_filename: support-app.pem
+# Adresse support affichée aux clients (emails transactionnels, pages de contact)
+cloud_support_email: support@essensys.fr
 cloud_support_public_repo: essensys-hub/essensys-support-site
 cloud_support_private_repo: essensys-hub/essensys-support
 # Project v2 « Essensys Roadmap » (essensys-hub #6)
